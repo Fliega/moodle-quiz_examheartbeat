@@ -1,6 +1,6 @@
 # quiz_examheartbeat
 
-Adds **Exam Heartbeat** to the **Results** menu of every quiz. It needs [`local_examheartbeat`](../README.md) and has no screens of its own.
+Adds **Exam Heartbeat** to the **Results** menu of every quiz. It needs [`local_examheartbeat`](https://github.com/Fliega/moodle-local_examheartbeat) and has no screens of its own.
 
 - While learners are sitting, it opens the live dashboard.
 - After everyone has finished, it opens the exam report.
