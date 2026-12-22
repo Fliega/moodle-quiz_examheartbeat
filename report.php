@@ -23,12 +23,7 @@
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-defined('MOODLE_INTERNAL') || die();
-
-global $CFG;
-if (!class_exists('quiz_default_report') && file_exists($CFG->dirroot . '/mod/quiz/report/default.php')) {
-    require_once($CFG->dirroot . '/mod/quiz/report/default.php');
-}
+use mod_quiz\local\reports\report_base;
 
 /**
  * Puts the Exam Heartbeat dashboard and report in the Results menu of a quiz.
@@ -41,7 +36,7 @@ if (!class_exists('quiz_default_report') && file_exists($CFG->dirroot . '/mod/qu
  * @copyright  2026 Fliega
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class quiz_examheartbeat_report extends quiz_default_report {
+class quiz_examheartbeat_report extends report_base {
     /**
      * Sends the user to the right place.
      *
