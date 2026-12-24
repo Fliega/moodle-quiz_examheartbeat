@@ -4,7 +4,7 @@ A quiz report plugin that adds *Exam Heartbeat* to the *Results* menu of every q
 [`local_examheartbeat`](https://github.com/Fliega/moodle-local_examheartbeat), which provides the exam dashboard and the
 exam report.
 
-![Moodle 5.0 to 5.2](https://img.shields.io/badge/Moodle-5.0%20to%205.2-f98012)
+![Moodle 5.0 to 5.3](https://img.shields.io/badge/Moodle-5.0%20to%205.3-f98012)
 [![License: GPL v3 or later](https://img.shields.io/badge/license-GPL--3.0--or--later-blue)](LICENSE)
 
 [Features](#features) · [Compatibility](#compatibility) · [Installation](#installation) ·
@@ -32,10 +32,10 @@ exam data is affected.
 | --- | --- |
 | Component | `quiz_examheartbeat` |
 | Install path | `mod/quiz/report/examheartbeat` |
-| Moodle | 5.0 to 5.2 |
+| Moodle | 5.0 to 5.3 |
 | PHP | 8.2 or later, as required by the Moodle release |
 | Databases | As supported by the main plugin. The report has no tables of its own. |
-| Release | 1.4.0 (beta) |
+| Release | 1.4.1 (beta) |
 | Dependencies | `local_examheartbeat`, version 2026121016 or later |
 
 ## Installation

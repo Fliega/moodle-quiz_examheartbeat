@@ -26,9 +26,9 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'quiz_examheartbeat';
-$plugin->version = 2026121016;
+$plugin->version = 2026122200;
 $plugin->requires = 2025041400;
-$plugin->supported = [500, 502];
+$plugin->supported = [500, 503];
 $plugin->maturity = MATURITY_BETA;
-$plugin->release = '1.4.0';
+$plugin->release = '1.4.1';
 $plugin->dependencies = ['local_examheartbeat' => 2026121016];
